@@ -82,7 +82,7 @@ export const projects = [
       "A Linear Regression app that estimates student marks from study hours, attendance and previous exam results. The model is evaluated with MAE and R2 score, and users get a prediction as soon as they enter their inputs.",
     image: "",
     github: "",
-    live: "https://student-marks-prediction-4gp5niuu44cgjxyljcbslh.streamlit.app/",
+    live: "https://student-marks-prediction.vercel.app/",
   },
   {
     title: "SmartAssist AI",
