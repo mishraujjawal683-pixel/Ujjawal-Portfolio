@@ -154,8 +154,6 @@ export const certifications = [
     year: "",
     url: "https://certificates.upgrad.com/778ac165-5e94-409c-a306-eccef2267ef1-Free%20Course%20Completion-PzJxgkf0NbcT4RMt.jpeg",
   },
-  { name: "Exploratory Data Analysis", issuer: "", year: "", url: "" },
-  { name: "Cloud Security Essentials for Executives", issuer: "", year: "", url: "" },
 ];
 
 export const education = [
