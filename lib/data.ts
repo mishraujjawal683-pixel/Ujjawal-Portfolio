@@ -67,12 +67,12 @@ export const projects = [
   {
     title: "Customer Churn Prediction",
     category: "ML App",
-    stack: ["Python", "Pandas", "NumPy", "Scikit-learn", "Streamlit"],
+    stack: ["Python", "FastAPI", "Pandas", "Scikit-learn"],
     description:
-      "An end-to-end machine learning app that predicts which customers are likely to leave a service. I cleaned the data, explored churn patterns, trained a classification model and built a Streamlit interface to show the predictions.",
+      "A Random Forest app that estimates churn probability from customer tenure, monthly charges, and contract type. It includes held-out evaluation metrics, a confusion matrix, feature importance, and sample data. The included dataset is synthetic and for demonstration only.",
     image: "",
     github: "",
-    live: "https://egpmxcjvnfwqdbt5kquunc.streamlit.app/",
+    live: "https://customer-churn-prediction.vercel.app/",
   },
   {
     title: "Student Marks Prediction",
