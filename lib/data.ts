@@ -69,7 +69,7 @@ export const projects = [
     category: "ML App",
     stack: ["Python", "FastAPI", "Pandas", "Scikit-learn"],
     description:
-      "A Random Forest app that estimates churn probability from customer tenure, monthly charges, and contract type. It includes held-out evaluation metrics, a confusion matrix, feature importance, and sample data. The included dataset is synthetic and for demonstration only.",
+      "A Random Forest app that estimates churn probability from customer tenure, monthly charges, and contract type, with batch CSV predictions and downloadable results. It also includes evaluation metrics, a confusion matrix, feature importance, and sample data. The training dataset is synthetic and for demonstration only.",
     image: "",
     github: "",
     live: "https://customer-churn-prediction.vercel.app/",
