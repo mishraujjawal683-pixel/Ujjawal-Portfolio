@@ -72,7 +72,7 @@ export const projects = [
       "A Random Forest app that estimates churn probability from customer tenure, monthly charges, and contract type, with batch CSV predictions and downloadable results. It also includes evaluation metrics, a confusion matrix, feature importance, and sample data. The training dataset is synthetic and for demonstration only.",
     image: "",
     github: "",
-    live: "https://customer-churn-prediction.vercel.app/",
+    live: "https://customer-churn-prediction-nu-steel.vercel.app/",
   },
   {
     title: "Student Marks Prediction",
