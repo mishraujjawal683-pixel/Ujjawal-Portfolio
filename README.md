@@ -1,6 +1,8 @@
 Portfolio link: https://ujjawal-portfolio-orcin.vercel.app/
 # Portfolio (Next.js + Tailwind)
 
+Use the theme selector in the header to switch between Ocean, Midnight, Emerald, and Sunset. Your selection is saved in this browser.
+
 ## Quick start (Windows)
 1. Extract the zip, then open THIS folder in VS Code (the one that contains package.json and app/).
 2. Double-click `start.bat` (or run: npm install, then npm run dev).

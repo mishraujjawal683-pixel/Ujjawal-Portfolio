@@ -37,13 +37,13 @@ export default function ProjectsGrid({ projects }: { projects: Project[] }) {
               ) : (
                 <div className="grid h-full place-items-center px-4 text-center text-lg font-extrabold tracking-tight text-white/90">{p.title}</div>
               )}
-              <span className="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold text-brand">{p.category}</span>
+              <span className="absolute left-3 top-3 rounded-full bg-surface/90 px-3 py-1 text-xs font-semibold text-brand">{p.category}</span>
               <div className="absolute right-3 top-3 flex gap-2">
                 {p.github && (
-                  <a href={p.github} target="_blank" rel="noreferrer" aria-label={`${p.title} on GitHub`} className="grid h-9 w-9 place-items-center rounded-full bg-white/90 text-ink transition hover:text-brand"><GitHubIcon /></a>
+                  <a href={p.github} target="_blank" rel="noreferrer" aria-label={`${p.title} on GitHub`} className="grid h-9 w-9 place-items-center rounded-full bg-surface/90 text-ink transition hover:text-brand"><GitHubIcon /></a>
                 )}
                 {p.live && (
-                  <a href={p.live} target="_blank" rel="noreferrer" aria-label={`${p.title} live demo`} className="grid h-9 w-9 place-items-center rounded-full bg-white/90 text-ink transition hover:text-brand"><ExternalIcon /></a>
+                  <a href={p.live} target="_blank" rel="noreferrer" aria-label={`${p.title} live demo`} className="grid h-9 w-9 place-items-center rounded-full bg-surface/90 text-ink transition hover:text-brand"><ExternalIcon /></a>
                 )}
               </div>
             </div>

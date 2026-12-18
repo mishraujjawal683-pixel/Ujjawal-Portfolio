@@ -1,9 +1,5 @@
 import type { Metadata } from "next";
-import { Manrope, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
-
-const sans = Manrope({ subsets: ["latin"], variable: "--font-sans" });
-const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono" });
 
 export const metadata: Metadata = {
   title: "Ujjawal Mishra | Entry-Level Data Analyst",
@@ -18,8 +14,15 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
-      <body className={`${sans.variable} ${mono.variable} font-sans`}>{children}</body>
+    <html lang="en" suppressHydrationWarning>
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(){try{var t=localStorage.getItem("portfolio-theme");if(["ocean","midnight","emerald","sunset"].indexOf(t)>-1){document.documentElement.dataset.theme=t}}catch(e){}})()`,
+          }}
+        />
+      </head>
+      <body className="font-sans">{children}</body>
     </html>
   );
 }

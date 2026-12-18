@@ -61,17 +61,17 @@ export default function Home() {
         {/* Hero (mobile) */}
         <section className="relative mx-auto flex h-[calc(100svh-64px)] max-h-[820px] max-w-3xl md:hidden flex-col items-center justify-center px-5 pb-20 pt-2 text-center sm:px-8">
           <div className="hero-in-2 w-[51vw] max-w-[260px]">
-            <div className="rounded-full bg-white p-2 shadow-xl shadow-slate-300/70 ring-1 ring-line">
+            <div className="rounded-full bg-surface p-2 shadow-xl shadow-slate-300/70 ring-1 ring-line">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={profile.photo} alt={`${profile.name}, portrait`}
-                className="aspect-square w-full rounded-full bg-white object-cover"
+                className="aspect-square w-full rounded-full bg-surface object-cover"
               />
             </div>
           </div>
 
           <div className="hero-in mt-[3svh] flex flex-col items-center">
-            <p className="inline-flex items-center gap-2 rounded-full bg-white px-4 py-1.5 text-xs font-medium text-muted shadow-md ring-1 ring-line">
+            <p className="inline-flex items-center gap-2 rounded-full bg-surface px-4 py-1.5 text-xs font-medium text-muted shadow-md ring-1 ring-line">
               <span className="pulse-dot h-2 w-2 rounded-full bg-green-400" /> {profile.availability}
             </p>
             <h1 className="mt-[2.5svh] text-3xl font-extrabold leading-tight tracking-tight">{profile.name}</h1>
@@ -84,7 +84,7 @@ export default function Home() {
               <a href="#projects" className="inline-flex items-center gap-2 rounded-xl bg-brand px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-brand/30 transition hover:-translate-y-0.5 hover:bg-brand-dark">
                 View My Work <ArrowIcon />
               </a>
-              <a href={profile.resume} download className="inline-flex items-center gap-2 rounded-xl bg-white px-6 py-3 text-sm font-semibold shadow-md ring-1 ring-line transition hover:-translate-y-0.5 hover:text-brand">
+              <a href={profile.resume} download className="inline-flex items-center gap-2 rounded-xl bg-surface px-6 py-3 text-sm font-semibold shadow-md ring-1 ring-line transition hover:-translate-y-0.5 hover:text-brand">
                 <DownloadIcon /> Download CV
               </a>
             </div>
@@ -94,7 +94,7 @@ export default function Home() {
                 <a
                   key={s.label} href={s.href} aria-label={s.label}
                   {...(s.ext ? { target: "_blank", rel: "noreferrer" } : {})}
-                  className="grid h-10 w-10 place-items-center rounded-xl bg-white text-muted shadow-md ring-1 ring-line transition hover:-translate-y-1 hover:text-brand"
+                  className="grid h-10 w-10 place-items-center rounded-xl bg-surface text-muted shadow-md ring-1 ring-line transition hover:-translate-y-1 hover:text-brand"
                 >
                   {s.icon}
                 </a>
@@ -142,12 +142,12 @@ export default function Home() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={profile.photo} alt={`${profile.name}, portrait`}
-                className="aspect-square w-full rounded-full bg-white object-cover"
+                className="aspect-square w-full rounded-full bg-surface object-cover"
               />
             </div>
-            <span className="float-a absolute -left-3 top-10 rounded-xl bg-white px-3 py-2 text-sm font-semibold shadow-lg ring-1 ring-line">{profile.badges[0]}</span>
-            <span className="float-b absolute -right-3 bottom-16 rounded-xl bg-white px-3 py-2 text-sm font-semibold shadow-lg ring-1 ring-line">{profile.badges[1]}</span>
-            <span className="absolute -bottom-3 left-1/2 flex -translate-x-1/2 items-center gap-2 whitespace-nowrap rounded-full bg-white px-4 py-2 text-xs font-semibold shadow-lg ring-1 ring-line">
+            <span className="float-a absolute -left-3 top-10 rounded-xl bg-surface px-3 py-2 text-sm font-semibold shadow-lg ring-1 ring-line">{profile.badges[0]}</span>
+            <span className="float-b absolute -right-3 bottom-16 rounded-xl bg-surface px-3 py-2 text-sm font-semibold shadow-lg ring-1 ring-line">{profile.badges[1]}</span>
+            <span className="absolute -bottom-3 left-1/2 flex -translate-x-1/2 items-center gap-2 whitespace-nowrap rounded-full bg-surface px-4 py-2 text-xs font-semibold shadow-lg ring-1 ring-line">
               <span className="pulse-dot h-2 w-2 rounded-full bg-green-500" /> {profile.availability}
             </span>
           </div>
@@ -188,7 +188,7 @@ export default function Home() {
               </div>
               <div className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-4">
                 {stats.map((s) => (
-                  <div key={s.label} className="rounded-xl border border-line bg-white p-4 text-center">
+                  <div key={s.label} className="rounded-xl border border-line bg-surface p-4 text-center">
                     <p className="text-2xl font-extrabold text-brand">{s.value}</p>
                     <p className="mt-1 text-xs text-muted">{s.label}</p>
                   </div>
@@ -233,7 +233,7 @@ export default function Home() {
           <div className="mx-auto max-w-3xl space-y-6 border-l-2 border-line pl-6">
             {experience.map((e) => (
               <div key={e.role} className="relative">
-                <span className="absolute -left-[33px] top-7 h-3 w-3 rounded-full bg-brand ring-4 ring-white" />
+                <span className="absolute -left-[33px] top-7 h-3 w-3 rounded-full bg-brand ring-4 ring-surface-alt" />
                 <div className={card}>
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <h3 className="text-xl font-bold">{e.role}</h3>
@@ -255,7 +255,7 @@ export default function Home() {
           <p className="mb-8 text-center"><span className="rounded-full bg-brand px-4 py-1.5 text-sm font-semibold text-white">{certifications.length} Earned</span></p>
           <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {certifications.map((c) => (
-              <li key={c.name} className={card + " bg-white"}>
+              <li key={c.name} className={card + " bg-surface"}>
                 <h3 className="font-bold">{c.name}</h3>
                 {c.issuer && <p className="mt-1 text-sm text-muted">{c.issuer}</p>}
                 {c.year && <p className="text-sm text-muted">{c.year}</p>}
@@ -288,7 +288,7 @@ export default function Home() {
         <Section id="activities" title="Activities & Achievements" intro={texts.activitiesIntro} alt>
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {activities.map((a) => (
-              <div key={a.title} className={card + " bg-white"}>
+              <div key={a.title} className={card + " bg-surface"}>
                 <h3 className="font-bold">{a.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted">{a.text}</p>
                 {a.link && (
@@ -350,7 +350,7 @@ export default function Home() {
             <div className="mt-3 flex gap-3">
               {social.map((s) => (
                 <a key={s.label} href={s.href} aria-label={s.label} {...(s.ext ? { target: "_blank", rel: "noreferrer" } : {})}
-                  className="grid h-10 w-10 place-items-center rounded-full border border-line bg-white text-muted transition hover:border-brand hover:text-brand">{s.icon}</a>
+                  className="grid h-10 w-10 place-items-center rounded-full border border-line bg-surface text-muted transition hover:border-brand hover:text-brand">{s.icon}</a>
               ))}
             </div>
           </div>

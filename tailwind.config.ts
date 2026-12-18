@@ -5,14 +5,20 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        ink: "#0F1B33",
-        muted: "#55627D",
-        brand: { DEFAULT: "#1D4ED8", dark: "#1E40AF", tint: "#EAF1FF" },
-        line: "#D9E2F2",
+        ink: "rgb(var(--ink) / <alpha-value>)",
+        muted: "rgb(var(--muted) / <alpha-value>)",
+        surface: "rgb(var(--surface) / <alpha-value>)",
+        "surface-alt": "rgb(var(--surface-alt) / <alpha-value>)",
+        brand: {
+          DEFAULT: "rgb(var(--brand) / <alpha-value>)",
+          dark: "rgb(var(--brand-dark) / <alpha-value>)",
+          tint: "rgb(var(--brand-tint) / <alpha-value>)",
+        },
+        line: "rgb(var(--line) / <alpha-value>)",
       },
       fontFamily: {
-        sans: ["var(--font-sans)", "system-ui", "sans-serif"],
-        mono: ["var(--font-mono)", "ui-monospace", "monospace"],
+        sans: ["Manrope", "Inter", "system-ui", "sans-serif"],
+        mono: ["JetBrains Mono", "SFMono-Regular", "ui-monospace", "monospace"],
       },
     },
   },
