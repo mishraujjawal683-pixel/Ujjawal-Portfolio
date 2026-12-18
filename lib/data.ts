@@ -25,7 +25,7 @@ export const profile = {
 
 export const texts = {
   skillsIntro: "Tools I use to clean, explore, visualize and model data",
-  projectsIntro: "Machine learning apps and automation I've built and deployed",
+  projectsIntro: "Machine learning apps, crop price forecasting and automation I've built and deployed",
   experienceIntro: "My professional journey so far",
   certificationsIntro: "Credentials validating my learning",
   educationIntro: "Academic journey and qualifications",
@@ -42,13 +42,13 @@ export const texts = {
 
 export const about = [
   "I'm a B.Tech student in Artificial Intelligence and Machine Learning and a Generative AI Intern. I'm comfortable with exploratory data analysis, data cleaning, dashboards and machine learning fundamentals.",
-  "I've built an AI agent with n8n, Mistral AI and SerpApi, plus two Streamlit apps that predict customer churn and student marks. I'm looking for an entry-level Data Analyst role where I can use data to support better decisions.",
+  "I've built an AI agent with n8n, Mistral AI and SerpApi, two apps that predict customer churn and student marks, and a crop price forecasting dashboard. I'm looking for an entry-level Data Analyst role where I can use data to support better decisions.",
 ];
 
 // Four numbers shown under the About text
 export const stats = [
   { value: "<1", label: "Years Experience" },
-  { value: "3", label: "Projects Completed" },
+  { value: "4", label: "Projects Completed" },
   { value: "7", label: "Certifications" },
   { value: "2", label: "Live Apps" },
 ];
@@ -93,6 +93,16 @@ export const projects = [
     image: "",
     github: "",
     live: "",
+  },
+  {
+    title: "Crop Price Forecasting",
+    category: "Data Analytics",
+    stack: ["JavaScript", "HTML/CSS", "Vercel", "data.gov.in API"],
+    description:
+      "A farmer-focused mandi dashboard for checking crop prices by district and unit, viewing a seven-day price trend estimate, and downloading mandi records as CSV. Live government data is used when the API key is configured; sample data is available otherwise.",
+    image: "",
+    github: "https://github.com/mishraujjawal683-pixel/Crop-Price-Forcasting",
+    live: "https://crop-price-forcasting-ut5w-78kr1ee57-mishraujjawal683-7414.vercel.app/",
   },
 ];
 
