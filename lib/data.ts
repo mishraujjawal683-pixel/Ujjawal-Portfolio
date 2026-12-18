@@ -102,7 +102,7 @@ export const projects = [
       "A farmer-focused mandi dashboard for checking crop prices by district and unit, viewing a seven-day price trend estimate, and downloading mandi records as CSV. Live government data is used when the API key is configured; sample data is available otherwise.",
     image: "",
     github: "https://github.com/mishraujjawal683-pixel/Crop-Price-Forcasting",
-    live: "https://crop-price-forcasting-ut5w-78kr1ee57-mishraujjawal683-7414.vercel.app/",
+    live: "https://crop-price-forcasting-ut5w.vercel.app/",
   },
 ];
 
