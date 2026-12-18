@@ -65,6 +65,16 @@ export const skills = [
 // category is used by the filter buttons. image: "/projects/name.png" (optional, put file in /public/projects)
 export const projects = [
   {
+    title: "SmartAssist AI",
+    category: "Automation",
+    stack: ["n8n", "Mistral AI", "SerpApi", "Webhooks"],
+    description:
+      "An AI agent with live web search, a calculator tool and memory for context-aware replies. I fixed SerpApi schema and rate-limit errors by moving the model from Groq to Mistral AI, and a SerpApi developer advocate featured it under #BuiltWithSerpApi.",
+    image: "",
+    github: "",
+    live: "",
+  },
+  {
     title: "Customer Churn Prediction",
     category: "ML App",
     stack: ["Python", "FastAPI", "Pandas", "Scikit-learn"],
@@ -83,16 +93,6 @@ export const projects = [
     image: "",
     github: "https://github.com/mishraujjawal683-pixel/Student-Marks-Prediction",
     live: "https://student-marks-prediction.vercel.app/",
-  },
-  {
-    title: "SmartAssist AI",
-    category: "Automation",
-    stack: ["n8n", "Mistral AI", "SerpApi", "Webhooks"],
-    description:
-      "An AI agent with live web search, a calculator tool and memory for context-aware replies. I fixed SerpApi schema and rate-limit errors by moving the model from Groq to Mistral AI, and a SerpApi developer advocate featured it under #BuiltWithSerpApi.",
-    image: "",
-    github: "",
-    live: "",
   },
   {
     title: "Crop Price Forecasting",
