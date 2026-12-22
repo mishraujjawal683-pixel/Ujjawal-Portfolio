@@ -59,8 +59,8 @@ export default function Home() {
 
       <main>
         {/* Hero (mobile) */}
-        <section className="relative mx-auto flex min-h-[calc(100svh_-_64px)] max-w-3xl md:hidden flex-col items-center justify-evenly px-5 py-6 text-center sm:px-8">
-          <div className="hero-in-2 aspect-square w-[60vw] max-w-[280px] shrink-0">
+        <section className="relative mx-auto flex min-h-[calc(100svh_-_64px)] max-w-3xl md:hidden flex-col items-center justify-evenly px-5 py-6 text-center sm:px-8 max-[700px]:py-4">
+          <div className="hero-in-2 aspect-square w-[51vw] max-w-[260px] shrink-0">
             <div className="rounded-full bg-surface p-2 shadow-xl shadow-slate-300/70 ring-1 ring-line">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
@@ -70,8 +70,8 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="hero-in mt-[3svh] flex flex-col items-center">
-            <p className="inline-flex items-center gap-2 rounded-full bg-surface px-4 py-1.5 text-xs font-medium text-muted shadow-md ring-1 ring-line">
+          <div className="hero-in mt-[3svh] flex flex-col items-center max-[700px]:mt-[2svh]">
+            <p className="inline-flex items-center gap-2 rounded-full bg-surface px-3 py-1.5 text-xs font-medium text-muted shadow-md ring-1 ring-line">
               <span className="pulse-dot h-2 w-2 rounded-full bg-green-400" /> {profile.availability}
             </p>
             <h1 className="mt-[2.5svh] text-3xl font-extrabold leading-tight tracking-tight">{profile.name}</h1>
@@ -81,10 +81,10 @@ export default function Home() {
             <p className="mt-[1.5svh] max-w-xs text-[15px] leading-relaxed text-muted">{profile.tagline}</p>
 
             <div className="mt-[1.5svh] flex flex-col items-center gap-2.5">
-              <a href="#projects" className="inline-flex items-center gap-2 rounded-xl bg-brand px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-brand/30 transition hover:-translate-y-0.5 hover:bg-brand-dark">
+              <a href="#projects" className="inline-flex items-center gap-2 rounded-full bg-brand px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-brand/30 transition hover:-translate-y-0.5 hover:bg-brand-dark">
                 View My Work <ArrowIcon />
               </a>
-              <a href={profile.resume} download className="inline-flex items-center gap-2 rounded-xl bg-surface px-6 py-3 text-sm font-semibold shadow-md ring-1 ring-line transition hover:-translate-y-0.5 hover:text-brand">
+              <a href={profile.resume} download className="inline-flex items-center gap-2 rounded-full bg-surface px-5 py-3 text-sm font-semibold shadow-md ring-1 ring-line transition hover:-translate-y-0.5 hover:text-brand">
                 <DownloadIcon /> Download Resume
               </a>
             </div>
@@ -94,7 +94,7 @@ export default function Home() {
                 <a
                   key={s.label} href={s.href} aria-label={s.label}
                   {...(s.ext ? { target: "_blank", rel: "noreferrer" } : {})}
-                  className="grid h-10 w-10 place-items-center rounded-xl bg-surface text-muted shadow-md ring-1 ring-line transition hover:-translate-y-1 hover:text-brand"
+                  className="grid h-10 w-10 place-items-center rounded-full bg-surface text-muted shadow-md ring-1 ring-line transition hover:-translate-y-1 hover:text-brand"
                 >
                   {s.icon}
                 </a>
