@@ -59,13 +59,13 @@ export default function Home() {
 
       <main>
         {/* Hero (mobile) */}
-        <section className="relative mx-auto flex h-[calc(100svh-64px)] max-h-[820px] max-w-3xl md:hidden flex-col items-center justify-center px-5 pb-20 pt-2 text-center sm:px-8">
-          <div className="hero-in-2 w-[51vw] max-w-[260px]">
+        <section className="relative mx-auto flex min-h-[calc(100svh_-_64px)] max-w-3xl md:hidden flex-col items-center justify-evenly px-5 py-6 text-center sm:px-8">
+          <div className="hero-in-2 aspect-square w-[60vw] max-w-[280px] shrink-0">
             <div className="rounded-full bg-surface p-2 shadow-xl shadow-slate-300/70 ring-1 ring-line">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={profile.photo} alt={`${profile.name}, portrait`}
-                className="aspect-square w-full rounded-full bg-surface object-cover"
+                className="aspect-square w-full rounded-full bg-surface object-contain"
               />
             </div>
           </div>
