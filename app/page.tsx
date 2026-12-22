@@ -85,7 +85,7 @@ export default function Home() {
                 View My Work <ArrowIcon />
               </a>
               <a href={profile.resume} download className="inline-flex items-center gap-2 rounded-xl bg-surface px-6 py-3 text-sm font-semibold shadow-md ring-1 ring-line transition hover:-translate-y-0.5 hover:text-brand">
-                <DownloadIcon /> Download CV
+                <DownloadIcon /> Download Resume
               </a>
             </div>
 
@@ -121,7 +121,7 @@ export default function Home() {
             <p className="mt-5 max-w-lg text-lg leading-relaxed text-muted">{profile.tagline}</p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a href="#projects" className={btnPrimary}>View My Work</a>
-              <a href={profile.resume} download className={btnGhost}>Download CV</a>
+              <a href={profile.resume} download className={btnGhost}>Download Resume</a>
             </div>
             <div className="mt-7 flex gap-3">
               {social.map((s) => (
