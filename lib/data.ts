@@ -20,7 +20,7 @@ export const profile = {
   // Roles that type out (mobile only) one after another under your name
   roles: ["Entry-Level Data Analyst", "Python & SQL Practitioner", "Machine Learning Enthusiast"],
   // 4th icon next to GitHub/LinkedIn/Email (leave "" to hide it)
-  extraLink: "https://egpmxcjvnfwqdbt5kquunc.streamlit.app/",
+  extraLink: "",
 };
 
 export const texts = {
@@ -49,8 +49,8 @@ export const about = [
 export const stats = [
   { value: "<1", label: "Years Experience" },
   { value: "4", label: "Projects Completed" },
-  { value: "7", label: "Certifications" },
-  { value: "2", label: "Live Apps" },
+  { value: "5", label: "Certifications" },
+  { value: "3", label: "Live Apps" },
 ];
 
 export const coreTech = ["Python", "SQL", "Excel", "Power BI", "Tableau", "Streamlit", "n8n"];
@@ -92,7 +92,7 @@ export const projects = [
       "A Linear Regression app that estimates student marks from study hours, attendance and previous exam results. The model is evaluated with MAE and R2 score, and users get a prediction as soon as they enter their inputs.",
     image: "",
     github: "https://github.com/mishraujjawal683-pixel/Student-Marks-Prediction",
-    live: "https://student-marks-prediction.vercel.app/",
+    live: "https://student-marks-prediction.vercel.app/predict",
   },
   {
     title: "Crop Price Forecasting",
