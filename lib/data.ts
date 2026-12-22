@@ -65,6 +65,16 @@ export const skills = [
 // category is used by the filter buttons. image: "/projects/name.png" (optional, put file in /public/projects)
 export const projects = [
   {
+    title: "Ujjawal Portfolio",
+    category: "Web Portfolio",
+    stack: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+    description:
+      "A responsive personal portfolio showcasing my data analytics skills, projects, certifications, experience, education and achievements with theme switching and mobile-friendly layouts.",
+    image: "",
+    github: "https://github.com/mishraujjawal683-pixel/Ujjawal-Portfolio",
+    live: "https://ujjawal-portfolio-orcin.vercel.app/",
+  },
+  {
     title: "SmartAssist AI",
     category: "Automation",
     stack: ["n8n", "Mistral AI", "SerpApi", "Webhooks"],
