@@ -53,24 +53,24 @@ export const stats = [
   { value: "3", label: "Live Apps" },
 ];
 
-export const coreTech = ["Python", "Pandas", "Scikit-learn", "FastAPI", "Vercel", "Statsmodels", "Chart.js", "n8n", "Mistral AI", "SerpApi", "Webhooks"];
+export const coreTech = ["Python", "SQL", "Pandas", "NumPy", "Statsmodels", "FastAPI", "Scikit-learn", "Excel", "Power BI", "Tableau", "JavaScript", "Chart.js"];
 
 export const skills = [
   {
-    group: "SmartAssist AI",
+    group: "Programming",
+    items: ["Python", "Pandas", "Scikit-learn", "Statsmodels", "FastAPI", "Random Forest", "Linear Regression", "n8n"],
+  },
+  {
+    group: "Analysis",
+    items: ["Churn Prediction", "Student Marks Prediction", "CSV Batch Prediction", "Model Evaluation", "Time-Series Forecasting", "Seasonal Average", "Holt-Winters", "ARIMA", "Weekly Forecasts"],
+  },
+  {
+    group: "Visualization",
+    items: ["Chart.js", "Crop Price Dashboard", "Market Analysis", "Forecast Charts"],
+  },
+  {
+    group: "AI & Automation",
     items: ["n8n", "Mistral AI", "SerpApi", "Webhooks", "AI Agents", "LLM Integration", "Live Web Search", "Conversation Memory", "Calculator Tools"],
-  },
-  {
-    group: "Customer Churn",
-    items: ["Python", "Pandas", "Scikit-learn", "Random Forest", "FastAPI", "Churn Classification", "CSV Batch Prediction", "Model Evaluation"],
-  },
-  {
-    group: "Student Marks",
-    items: ["Python", "Pandas", "Scikit-learn", "Linear Regression", "FastAPI", "Feature Engineering", "Model Metrics", "Marks Prediction"],
-  },
-  {
-    group: "Crop Price Forecasting",
-    items: ["Python", "Pandas", "Statsmodels", "Chart.js", "Time-Series Forecasting", "Seasonal Average", "Holt-Winters", "ARIMA", "Weekly Forecasts", "Market Analysis"],
   },
 ];
 
