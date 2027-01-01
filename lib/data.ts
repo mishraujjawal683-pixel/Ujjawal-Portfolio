@@ -53,7 +53,7 @@ export const stats = [
   { value: "3", label: "Live Apps" },
 ];
 
-export const coreTech = ["Python", "SQL", "Excel", "Power BI", "Tableau", "Streamlit", "n8n"];
+export const coreTech = ["Python", "SQL", "Pandas", "FastAPI", "Scikit-learn", "Excel", "Power BI", "Tableau", "JavaScript", "HTML/CSS"];
 
 export const skills = [
   { group: "Programming", items: ["Python", "Pandas", "NumPy", "Scikit-learn", "SQL"] },
@@ -77,9 +77,9 @@ export const projects = [
   {
     title: "Customer Churn Prediction",
     category: "ML App",
-    stack: ["Python", "FastAPI", "Pandas", "Scikit-learn"],
+    stack: ["Python", "FastAPI", "Random Forest", "Scikit-learn", "Pandas"],
     description:
-      "A Random Forest app that estimates churn probability from customer tenure, monthly charges, and contract type, with batch CSV predictions and downloadable results. It also includes evaluation metrics, a confusion matrix, feature importance, and sample data. The training dataset is synthetic and for demonstration only.",
+      "A FastAPI and Random Forest web app that predicts customer churn probability from tenure, monthly charges, and contract type. It supports individual and batch CSV predictions, downloadable results, accuracy metrics, a confusion matrix, feature importance, and sample dataset download. The training data is synthetic and intended for demonstration only.",
     image: "/projects/churn.svg",
     github: "https://github.com/mishraujjawal683-pixel/Customer-churn-prediction-",
     live: "https://customer-churn-prediction-nu-steel.vercel.app/",
@@ -87,9 +87,9 @@ export const projects = [
   {
     title: "Student Marks Prediction",
     category: "ML App",
-    stack: ["Python", "Scikit-learn", "Pandas", "Streamlit"],
+    stack: ["Python", "FastAPI", "Linear Regression", "Scikit-learn", "Pandas"],
     description:
-      "A Linear Regression app that estimates student marks from study hours, attendance and previous exam results. The model is evaluated with MAE and R2 score, and users get a prediction as soon as they enter their inputs.",
+      "A FastAPI web app that estimates student marks from study hours, attendance, and previous exam performance using Linear Regression. It provides a prediction form, held-out model metrics, and the bundled practice dataset. Predictions are estimates based on synthetic demo data.",
     image: "/projects/student-marks.svg",
     github: "https://github.com/mishraujjawal683-pixel/Student-Marks-Prediction",
     live: "https://student-marks-prediction.vercel.app/predict",
@@ -99,7 +99,7 @@ export const projects = [
     category: "Data Analytics",
     stack: ["JavaScript", "HTML/CSS", "Vercel", "data.gov.in API"],
     description:
-      "A farmer-focused mandi dashboard for checking crop prices by district and unit, viewing a seven-day price trend estimate, and downloading mandi records as CSV. Live government data is used when the API key is configured; sample data is available otherwise.",
+      "A farmer-focused mandi dashboard for Uttar Pradesh that checks crop prices by district and unit, shows crop price forecasts and mandi details, and downloads crop records as CSV. It uses the data.gov.in API when a key is configured and includes local sample fallback data.",
     image: "/projects/crop-price.svg",
     github: "https://github.com/mishraujjawal683-pixel/Crop-Price-Forcasting",
     live: "https://crop-price-forcasting-ut5w.vercel.app/",
