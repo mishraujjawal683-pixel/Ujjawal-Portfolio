@@ -152,19 +152,19 @@ export const certifications = [
     name: "Introduction to Generative AI Studio",
     issuer: "Google",
     year: "",
-    url: "",
+    url: "https://pdftolink.io/file/r2_dXNlcnMvOWZiYzM4ODMtNWUxZC00NzFlLWFlM2QtMTA3ODg3NWI2Nzk2LzJiNTE4NzgzLWFkNTQtNDg0ZS05OWQxLTI5ZGQyNTNkYWU4MC5qcGc/",
   },
   {
     name: "Basics of Python",
     issuer: "UniAthena",
     year: "",
-    url: "",
+    url: "https://pdftolink.io/file/r2_dXNlcnMvOWZiYzM4ODMtNWUxZC00NzFlLWFlM2QtMTA3ODg3NWI2Nzk2L2Y1YTRlYjkyLTdjMDEtNDRmNi05ZDhmLTdmZjYxYTU3ZjdjNS5wZGY/",
   },
   {
     name: "Cloud Security Essentials for Executives",
     issuer: "AWS Training and Certification",
     year: "",
-    url: "",
+    url: "https://pdftolink.io/file/r2_dXNlcnMvOWZiYzM4ODMtNWUxZC00NzFlLWFlM2QtMTA3ODg3NWI2Nzk2LzY3ZGMzMDM2LTY3MTctNGM3OC05YWM2LTU3ZmQ2NDJmMjBhNS5wZGY/",
   },
 ];
 
