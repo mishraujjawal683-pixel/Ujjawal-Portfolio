@@ -78,12 +78,8 @@ export const projects = [
     title: "Customer Churn Prediction",
     category: "ML App",
     stack: ["Python", "Pandas", "Scikit-learn", "FastAPI", "Vercel"],
-    details: [
-      "Built a web app that estimates churn probability from customer tenure, monthly charges, and contract type.",
-      "Trained a Random Forest classifier with a preprocessing pipeline (one-hot encoding) on a small synthetic dataset.",
-      "Added single and batch CSV predictions (up to 5,000 rows) with downloadable results.",
-      "Displayed accuracy, precision, recall, a confusion matrix, and feature importance.",
-    ],
+    description:
+      "A FastAPI web app that estimates customer churn from tenure, monthly charges, and contract type. It uses Random Forest with batch CSV predictions and model evaluation.",
     image: "/projects/churn.svg",
     github: "https://github.com/mishraujjawal683-pixel/Customer-churn-prediction-",
     live: "https://customer-churn-prediction-nu-steel.vercel.app/",
@@ -92,11 +88,8 @@ export const projects = [
     title: "Student Marks Prediction",
     category: "ML App",
     stack: ["Python", "Pandas", "Scikit-learn", "FastAPI", "Vercel"],
-    details: [
-      "Built a web app that predicts marks from study hours, attendance, and previous exam performance.",
-      "Trained a Linear Regression model on 200 synthetic records; achieved MAE 2.05 and R2 0.97 on a 20% test split.",
-      "Developed FastAPI endpoints for predictions, model metrics, and data, with a responsive HTML/JavaScript interface.",
-    ],
+    description:
+      "A Linear Regression web app that predicts student marks from study hours, attendance, and previous exam performance, with model metrics and a responsive interface.",
     image: "/projects/student-marks.svg",
     github: "https://github.com/mishraujjawal683-pixel/Student-Marks-Prediction",
     live: "https://student-marks-prediction.vercel.app/predict",
@@ -105,12 +98,8 @@ export const projects = [
     title: "Crop Price Forecasting (UP Mandis)",
     category: "Data Analytics",
     stack: ["Python", "Pandas", "Statsmodels", "Chart.js"],
-    details: [
-      "Built an end-to-end system to forecast weekly mandi prices of wheat, potato, onion, mustard, and tomato across Uttar Pradesh markets.",
-      "Developed a data pipeline using the data.gov.in (Agmarknet) API; cleaned and aggregated daily prices into weekly time series.",
-      "Compared Seasonal Average, Holt-Winters, and ARIMA models on a 26-week holdout using MAPE, and generated 26-week forecasts with 80% prediction ranges.",
-      "Created a rule-based hold/sell signal and an interactive dashboard with live prices, seasonality and rainfall analysis, price alerts, and a storage-cost calculator.",
-    ],
+    description:
+      "An end-to-end UP mandi price forecasting dashboard comparing Seasonal Average, Holt-Winters, and ARIMA models with weekly forecasts and live market analysis.",
     image: "/projects/crop-price.svg",
     github: "https://github.com/mishraujjawal683-pixel/Crop-Price-Forcasting",
     live: "https://crop-price-forcasting-ut5w.vercel.app/",
