@@ -59,44 +59,45 @@ export default function Header({ name, initials, nav }: { name: string; initials
             type="button"
             aria-label="Close navigation menu"
             onClick={() => setOpen(false)}
-            className="absolute inset-0 h-full w-full bg-ink/25 backdrop-blur-sm"
+            className="nav-backdrop-in absolute inset-0 h-full w-full bg-ink/20 backdrop-blur-[3px]"
           />
           <aside
             id="mobile-navigation"
             aria-label="Mobile navigation"
-            className="absolute inset-y-0 right-0 flex w-[min(86vw,420px)] flex-col border-l border-line bg-surface shadow-2xl"
+            className="nav-panel-in absolute inset-y-2 right-2 flex w-[min(78vw,350px)] flex-col overflow-hidden rounded-3xl border border-line/70 bg-surface/80 shadow-2xl shadow-ink/20 backdrop-blur-2xl"
           >
-            <div className="flex h-[88px] shrink-0 items-center justify-between border-b border-line px-6">
-              <div className="flex items-center gap-4">
-                <span className="grid h-12 w-12 place-items-center rounded-2xl bg-brand text-lg font-bold text-white shadow-lg shadow-brand/25">{initials}</span>
-                <span className="text-xl font-semibold text-ink">Navigation</span>
+            <div className="flex h-[76px] shrink-0 items-center justify-between border-b border-line/70 px-5">
+              <div className="flex items-center gap-3">
+                <span className="grid h-10 w-10 place-items-center rounded-xl bg-brand text-base font-bold text-white shadow-lg shadow-brand/25">{initials}</span>
+                <span className="text-lg font-semibold text-ink">Navigation</span>
               </div>
               <button
                 type="button"
                 aria-label="Close navigation menu"
                 onClick={() => setOpen(false)}
-                className="grid h-10 w-10 place-items-center rounded-full text-muted transition hover:bg-brand-tint hover:text-brand"
+                className="grid h-9 w-9 place-items-center rounded-full text-muted transition hover:rotate-90 hover:bg-brand-tint hover:text-brand"
               >
                 <span aria-hidden="true" className="text-3xl leading-none">×</span>
               </button>
             </div>
-            <nav className="flex-1 space-y-1 overflow-y-auto px-5 py-5">
-              {nav.map(([label, href]) => (
+            <nav className="flex-1 space-y-1 overflow-y-auto px-4 py-4">
+              {nav.map(([label, href], index) => (
                 <a
                   key={href}
                   href={href}
                   onClick={() => setOpen(false)}
-                  className="block rounded-2xl px-5 py-3.5 text-lg font-medium text-muted transition hover:bg-brand-tint hover:text-brand focus-visible:bg-brand-tint"
+                  style={{ animationDelay: `${index * 35}ms` }}
+                  className="nav-item-in block rounded-xl px-4 py-3 text-base font-medium text-muted transition duration-200 hover:translate-x-1 hover:bg-brand-tint hover:text-brand focus-visible:bg-brand-tint"
                 >
                   {label}
                 </a>
               ))}
             </nav>
-            <div className="shrink-0 border-t border-line bg-surface-alt px-5 pb-6 pt-5">
+            <div className="shrink-0 border-t border-line/70 bg-surface/60 px-4 pb-5 pt-4">
               <a
                 href="#contact"
                 onClick={() => setOpen(false)}
-                className="flex w-full items-center justify-center rounded-2xl bg-brand px-5 py-4 text-lg font-bold text-white transition hover:bg-brand-dark"
+                className="flex w-full items-center justify-center rounded-xl bg-gradient-to-r from-brand to-brand-dark px-5 py-3.5 text-base font-bold text-white shadow-lg shadow-brand/20 transition hover:-translate-y-0.5 hover:shadow-xl"
               >
                 Hire Me
               </a>

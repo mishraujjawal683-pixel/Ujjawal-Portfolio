@@ -58,9 +58,22 @@ body { @apply bg-surface-alt text-ink antialiased; }
 .hero-in { animation: rise .7s ease-out both; }
 .hero-in-2 { animation: rise .7s .12s ease-out both; }
 
+@keyframes nav-panel-in {
+  from { opacity: 0; transform: translateX(28px) scale(.98); }
+  to { opacity: 1; transform: translateX(0) scale(1); }
+}
+@keyframes nav-backdrop-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes nav-item-in {
+  from { opacity: 0; transform: translateX(10px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+.nav-panel-in { animation: nav-panel-in .28s cubic-bezier(.2,.8,.2,1) both; }
+.nav-backdrop-in { animation: nav-backdrop-in .2s ease-out both; }
+.nav-item-in { animation: nav-item-in .28s ease-out both; }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .hero-in, .hero-in-2 { animation: none; }
+  .hero-in, .hero-in-2, .nav-panel-in, .nav-backdrop-in, .nav-item-in { animation: none; }
 }
 
 /* Scroll reveal, floating badges, tab fade */
