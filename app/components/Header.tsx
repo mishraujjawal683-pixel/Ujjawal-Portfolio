@@ -24,9 +24,7 @@ export default function Header({ name, initials, nav }: { name: string; initials
           ))}
         </nav>
         <div className="flex items-center gap-2">
-          <div className="hidden sm:block">
-            <ThemeSwitcher />
-          </div>
+          <ThemeSwitcher />
           <a href="#contact" className="hidden items-center rounded-full bg-brand px-5 py-2 text-sm font-semibold text-white transition hover:bg-brand-dark md:inline-flex">Hire Me</a>
           <button
             aria-label="Menu" aria-expanded={open} onClick={() => setOpen(!open)}
@@ -41,9 +39,6 @@ export default function Header({ name, initials, nav }: { name: string; initials
           {nav.map(([label, href]) => (
             <a key={href} href={href} onClick={() => setOpen(false)} className="block py-2 text-sm font-medium text-muted hover:text-brand">{label}</a>
           ))}
-          <div className="mt-2 border-t border-line pt-3 sm:hidden">
-            <ThemeSwitcher />
-          </div>
         </nav>
       )}
     </header>
