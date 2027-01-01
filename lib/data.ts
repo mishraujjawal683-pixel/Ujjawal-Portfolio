@@ -41,8 +41,8 @@ export const texts = {
 };
 
 export const about = [
-  "I'm a B.Tech student in Artificial Intelligence and Machine Learning and a Generative AI Intern. I'm comfortable with exploratory data analysis, data cleaning, dashboards and machine learning fundamentals.",
-  "I've built an AI agent with n8n, Mistral AI and SerpApi, two apps that predict customer churn and student marks, and a crop price forecasting dashboard. I'm looking for an entry-level Data Analyst role where I can use data to support better decisions.",
+  "I'm a B.Tech student in Artificial Intelligence and Machine Learning and a Generative AI Intern skilled in Python, SQL, Excel, Power BI, and Tableau. I build end-to-end data systems, dashboards, and machine learning web apps.",
+  "My work includes an UP mandi price forecasting system using ARIMA, Holt-Winters, and seasonal models, plus customer churn and student marks prediction apps using Scikit-learn and FastAPI. I'm seeking an entry-level Data Analyst role to turn data into clear, actionable decisions.",
 ];
 
 // Four numbers shown under the About text
@@ -53,12 +53,12 @@ export const stats = [
   { value: "3", label: "Live Apps" },
 ];
 
-export const coreTech = ["Python", "SQL", "Pandas", "FastAPI", "Scikit-learn", "Excel", "Power BI", "Tableau", "JavaScript", "HTML/CSS"];
+export const coreTech = ["Python", "SQL", "Pandas", "NumPy", "Statsmodels", "FastAPI", "Scikit-learn", "Excel", "Power BI", "Tableau", "JavaScript", "Chart.js"];
 
 export const skills = [
-  { group: "Programming", items: ["Python", "Pandas", "NumPy", "Scikit-learn", "SQL"] },
-  { group: "Analysis", items: ["Exploratory data analysis", "Data cleaning", "Predictive analytics", "Machine learning fundamentals"] },
-  { group: "Visualization", items: ["Microsoft Excel", "Power BI", "Tableau", "Streamlit"] },
+  { group: "Programming", items: ["Python", "Pandas", "NumPy", "Scikit-learn", "Statsmodels", "SQL"] },
+  { group: "Analysis", items: ["Exploratory data analysis", "Data cleaning", "Data pipelines", "Time-series forecasting", "Predictive analytics"] },
+  { group: "Visualization", items: ["Microsoft Excel", "Power BI", "Tableau", "Streamlit", "Chart.js"] },
   { group: "AI & Automation", items: ["Generative AI", "n8n workflows", "Mistral AI", "LLM integration", "SerpApi", "API integration"] },
 ];
 
@@ -79,7 +79,7 @@ export const projects = [
     category: "ML App",
     stack: ["Python", "FastAPI", "Random Forest", "Scikit-learn", "Pandas"],
     description:
-      "A FastAPI and Random Forest web app that predicts customer churn probability from tenure, monthly charges, and contract type. It supports individual and batch CSV predictions, downloadable results, accuracy metrics, a confusion matrix, feature importance, and sample dataset download. The training data is synthetic and intended for demonstration only.",
+      "A FastAPI web app that estimates churn probability from tenure, monthly charges, and contract type. A Random Forest classifier uses a preprocessing pipeline with one-hot encoding on a small synthetic dataset. It includes single and batch CSV predictions for up to 5,000 rows, downloadable results, accuracy, precision, recall, a confusion matrix, and feature importance.",
     image: "/projects/churn.svg",
     github: "https://github.com/mishraujjawal683-pixel/Customer-churn-prediction-",
     live: "https://customer-churn-prediction-nu-steel.vercel.app/",
@@ -89,7 +89,7 @@ export const projects = [
     category: "ML App",
     stack: ["Python", "FastAPI", "Linear Regression", "Scikit-learn", "Pandas"],
     description:
-      "A FastAPI web app that estimates student marks from study hours, attendance, and previous exam performance using Linear Regression. It provides a prediction form, held-out model metrics, and the bundled practice dataset. Predictions are estimates based on synthetic demo data.",
+      "A FastAPI web app that predicts student marks from study hours, attendance, and previous exam performance. A Linear Regression model trained on 200 synthetic records achieved MAE 2.05 and R² 0.97 on a 20% test split. It includes prediction, model-metrics, and dataset endpoints with a responsive HTML and JavaScript interface.",
     image: "/projects/student-marks.svg",
     github: "https://github.com/mishraujjawal683-pixel/Student-Marks-Prediction",
     live: "https://student-marks-prediction.vercel.app/predict",
@@ -97,9 +97,9 @@ export const projects = [
   {
     title: "Crop Price Forecasting",
     category: "Data Analytics",
-    stack: ["JavaScript", "HTML/CSS", "Vercel", "data.gov.in API"],
+    stack: ["Python", "Pandas", "Statsmodels", "Chart.js", "data.gov.in API"],
     description:
-      "A farmer-focused mandi dashboard for Uttar Pradesh that checks crop prices by district and unit, shows crop price forecasts and mandi details, and downloads crop records as CSV. It uses the data.gov.in API when a key is configured and includes local sample fallback data.",
+      "An end-to-end mandi price forecasting system for wheat, potato, onion, mustard, and tomato across Uttar Pradesh markets. It cleans data.gov.in daily records into weekly series, compares Seasonal Average, Holt-Winters, and ARIMA using MAPE, and generates 26-week forecasts with hold/sell signals and an interactive dashboard.",
     image: "/projects/crop-price.svg",
     github: "https://github.com/mishraujjawal683-pixel/Crop-Price-Forcasting",
     live: "https://crop-price-forcasting-ut5w.vercel.app/",
@@ -137,22 +137,22 @@ export const certifications = [
     url: "https://www.theforage.com/completion-certificates/ifobHAoMjQs9s6bKS/gMTdCXwDdLYoXZ3wG_ifobHAoMjQs9s6bKS_6904d60ebdd1b392dc8b5306_1782632139766_completion_certificate.pdf",
   },
   {
-    name: "Critical Thinking in the AI Era",
-    issuer: "HP LIFE",
+    name: "Introduction to Generative AI Studio",
+    issuer: "Google",
     year: "",
-    url: "https://www.life-global.org/certificate/97738e0c-f070-471b-858c-97e2cb2a4a14",
+    url: "",
   },
   {
-    name: "ChatGPT for Students",
-    issuer: "GUVI",
+    name: "Basics of Python",
+    issuer: "UniAthena",
     year: "",
-    url: "https://www.guvi.in/verify-certificate?id=9478R7806BT1Xi5h18&course=bharatopenai",
+    url: "",
   },
   {
-    name: "Fundamentals of Cloud Computing",
-    issuer: "upGrad",
+    name: "Cloud Security Essentials for Executives",
+    issuer: "AWS Training and Certification",
     year: "",
-    url: "https://certificates.upgrad.com/778ac165-5e94-409c-a306-eccef2267ef1-Free%20Course%20Completion-PzJxgkf0NbcT4RMt.jpeg",
+    url: "",
   },
 ];
 
