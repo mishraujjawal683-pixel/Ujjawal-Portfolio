@@ -1,13 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
-  <rect width="960" height="540" fill="#08111d"/>
-  <rect x="48" y="48" width="864" height="444" rx="24" fill="#101c2e" stroke="#263750"/>
-  <text x="82" y="98" fill="#f8fafc" font-family="Arial" font-size="26" font-weight="700">Crop Price Forecasting</text>
-  <rect x="82" y="126" width="796" height="54" rx="14" fill="#17243a"/>
-  <text x="112" y="160" fill="#94a3b8" font-family="Arial" font-size="17">District</text>
-  <text x="360" y="160" fill="#94a3b8" font-family="Arial" font-size="17">Crop</text>
-  <text x="608" y="160" fill="#94a3b8" font-family="Arial" font-size="17">Unit</text>
-  <rect x="82" y="202" width="796" height="246" rx="18" fill="#17243a"/>
-  <line x1="118" y1="388" x2="842" y2="388" stroke="#334155" stroke-width="2"/>
-  <polyline points="118,356 180,330 242,342 304,292 366,306 428,270 490,282 552,236 614,250 676,214 738,224 842,176" fill="none" stroke="#34d399" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="112" y="428" fill="#86efac" font-family="Arial" font-size="18">7-day mandi price trend  •  CSV export</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="480" y1="0" x2="480" y2="402" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#163C66"/>
+      <stop offset=".62" stop-color="#2A7B83"/>
+      <stop offset="1" stop-color="#C0B76D"/>
+    </linearGradient>
+    <linearGradient id="field" x1="480" y1="284" x2="480" y2="540" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D9B858"/>
+      <stop offset=".45" stop-color="#7BA855"/>
+      <stop offset="1" stop-color="#245B51"/>
+    </linearGradient>
+    <linearGradient id="chart" x1="610" y1="340" x2="836" y2="197" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67E5B7"/>
+      <stop offset="1" stop-color="#B6FFCB"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="602" y1="76" x2="899" y2="315" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10233C" stop-opacity=".93"/>
+      <stop offset="1" stop-color="#132B3F" stop-opacity=".84"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0" cy="0" r="1" gradientTransform="matrix(0 144 -144 0 223 137)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FBE5A0" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#FBE5A0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#sky)"/>
+  <circle cx="223" cy="137" r="144" fill="url(#sun)"/>
+  <circle cx="223" cy="137" r="42" fill="#FFD987" fill-opacity=".9"/>
+  <path d="M0 303c104-60 184-48 271-13 97 39 172 35 274-12 126-57 251-49 415 20v93H0v-88Z" fill="#427A69"/>
+  <path d="M0 350c125-66 228-38 341 8 105 43 176 52 295 5 102-40 205-67 324-20v197H0V350Z" fill="url(#field)"/>
+  <path d="M0 435c135-83 247-78 361-19 114 60 213 73 328 18 92-44 171-81 271-37v143H0V435Z" fill="#2D7051"/>
+  <g stroke="#F5D883" stroke-opacity=".62" stroke-width="4">
+    <path d="M-24 540c139-117 266-152 392-154M78 540c117-99 226-134 340-139M208 540c95-78 182-111 281-122"/>
+    <path d="M984 540c-131-117-251-151-372-154M889 540c-114-98-217-132-326-139M761 540c-93-78-176-110-271-122"/>
+  </g>
+  <g fill="#F4D889">
+    <path d="M111 337c-16-22-11-45 8-57 17 17 16 39-8 57ZM157 319c-8-26 3-46 25-50 10 23 1 43-25 50ZM236 339c-20-17-22-40-7-55 21 12 25 34 7 55Z"/>
+    <path d="M823 337c16-22 11-45-8-57-17 17-16 39 8 57ZM777 319c8-26-3-46-25-50-10 23-1 43 25 50ZM698 339c20-17 22-40 7-55-21 12-25 34-7 55Z"/>
+  </g>
+  <g transform="rotate(-5 746 194)">
+    <rect x="572" y="70" width="329" height="251" rx="24" fill="url(#glass)" stroke="#D4F5DE" stroke-opacity=".66" stroke-width="2"/>
+    <text x="603" y="111" fill="#ECFFF3" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2">UP MANDI OUTLOOK</text>
+    <text x="603" y="137" fill="#A8C9C1" font-family="Arial,sans-serif" font-size="13">WEEKLY CROP PRICE FORECAST</text>
+    <path d="M603 254h264M603 218h264M603 182h264" stroke="#C4E5D8" stroke-opacity=".2"/>
+    <path d="m612 238 37-29 39 11 43-42 38 17 42-45 36 9 45-43" stroke="url(#chart)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="m854 116 38 11v48c-12 26-25 39-43 50-16-9-28-24-35-44v-37l40-28Z" fill="#4BD49D" fill-opacity=".17" stroke="#8BF0C6" stroke-opacity=".85" stroke-width="2"/>
+    <path d="m847 159 11 11 23-28" stroke="#B8FFD8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="603" y="278" width="84" height="22" rx="11" fill="#1B705D"/>
+    <text x="616" y="293" fill="#CFFFE8" font-family="Arial,sans-serif" font-size="11" font-weight="700">HOLD / SELL</text>
+    <text x="701" y="294" fill="#C1DAD2" font-family="Arial,sans-serif" font-size="12">26-week outlook</text>
+  </g>
+  <g transform="translate(79 77)">
+    <rect width="178" height="42" rx="21" fill="#102B3C" fill-opacity=".78" stroke="#D2EECF" stroke-opacity=".55"/>
+    <circle cx="23" cy="21" r="6" fill="#B6E884"/>
+    <text x="39" y="27" fill="#E9F6DF" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1">FARM MARKET DATA</text>
+  </g>
+  <text x="304" y="494" fill="#F1F7D5" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="3">GROW  •  FORECAST  •  PLAN</text>
 </svg>

@@ -1,17 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
-  <rect width="960" height="540" fill="#09111f"/>
-  <rect x="48" y="48" width="864" height="444" rx="24" fill="#101c2e" stroke="#263750"/>
-  <rect x="48" y="48" width="864" height="64" rx="24" fill="#15243a"/>
-  <circle cx="82" cy="80" r="10" fill="#34d399"/>
-  <text x="106" y="88" fill="#dbeafe" font-family="Arial" font-size="24" font-weight="700">SmartAssist AI</text>
-  <rect x="84" y="148" width="520" height="86" rx="18" fill="#1b2c46"/>
-  <circle cx="126" cy="191" r="24" fill="#2563eb"/>
-  <text x="168" y="184" fill="#bfdbfe" font-family="Arial" font-size="20">How can I help you today?</text>
-  <text x="168" y="218" fill="#94a3b8" font-family="Arial" font-size="16">Web search, calculations and context memory</text>
-  <rect x="356" y="258" width="520" height="86" rx="18" fill="#12372f"/>
-  <text x="388" y="292" fill="#d1fae5" font-family="Arial" font-size="20">Live web search connected</text>
-  <text x="388" y="326" fill="#86efac" font-family="Arial" font-size="16">n8n workflow + Mistral AI</text>
-  <rect x="84" y="382" width="792" height="70" rx="18" fill="#0b1626" stroke="#2d4162"/>
-  <text x="112" y="424" fill="#64748b" font-family="Arial" font-size="18">Ask SmartAssist...</text>
-  <rect x="806" y="398" width="48" height="38" rx="10" fill="#2563eb"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="42" y1="20" x2="918" y2="536" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101C42"/>
+      <stop offset=".52" stop-color="#172D5C"/>
+      <stop offset="1" stop-color="#071222"/>
+    </linearGradient>
+    <linearGradient id="orb" x1="369" y1="118" x2="603" y2="384" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#75F2FF"/>
+      <stop offset=".48" stop-color="#5478FF"/>
+      <stop offset="1" stop-color="#9D5CFF"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="67" y1="70" x2="883" y2="474" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#223760" stop-opacity=".92"/>
+      <stop offset="1" stop-color="#101C36" stop-opacity=".88"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 244 -287 0 482 260)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#397BFF" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#397BFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur" x="220" y="12" width="520" height="520" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="48"/>
+    </filter>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <rect width="960" height="540" fill="url(#glow)"/>
+  <circle cx="480" cy="261" r="150" fill="#3F72FF" fill-opacity=".52" filter="url(#blur)"/>
+  <path d="M0 433C160 377 250 487 405 424s254-108 555-5v121H0V433Z" fill="#071222" fill-opacity=".6"/>
+  <g stroke="#9AB6FF" stroke-opacity=".24">
+    <path d="M64 120h160v1H64zM736 405h160v1H736zM129 75v83M831 384v76"/>
+    <circle cx="68" cy="226" r="3" fill="#78E8FF" stroke="none"/>
+    <circle cx="892" cy="175" r="3" fill="#78E8FF" stroke="none"/>
+    <circle cx="806" cy="99" r="2" fill="#A88CFF" stroke="none"/>
+    <circle cx="146" cy="420" r="2" fill="#A88CFF" stroke="none"/>
+  </g>
+  <g opacity=".8" stroke="#78E8FF" stroke-width="2">
+    <path d="M250 172h72q20 0 20 20v38"/>
+    <path d="M710 195h-58q-20 0-20 20v38"/>
+    <path d="M260 342h72q20 0 20-20v-27"/>
+    <path d="M704 342h-54q-20 0-20-20v-24"/>
+  </g>
+  <g fill="#76EFFF">
+    <circle cx="342" cy="230" r="5"/><circle cx="652" cy="215" r="5"/>
+    <circle cx="342" cy="322" r="5"/><circle cx="650" cy="322" r="5"/>
+  </g>
+  <circle cx="480" cy="261" r="130" stroke="#8BEAFF" stroke-opacity=".2" stroke-width="1"/>
+  <circle cx="480" cy="261" r="108" stroke="#8BEAFF" stroke-opacity=".24" stroke-width="1" stroke-dasharray="3 10"/>
+  <circle cx="480" cy="261" r="82" fill="url(#orb)" fill-opacity=".2" stroke="#A7F7FF" stroke-opacity=".8" stroke-width="2"/>
+  <circle cx="480" cy="261" r="66" fill="#1B2C5C" stroke="#C8FBFF" stroke-opacity=".48"/>
+  <path d="M442 260c0-21 17-38 38-38h28c20 0 36 16 36 36v4c0 20-16 36-36 36h-19l-23 16v-19c-14-6-24-19-24-35Z" fill="url(#orb)"/>
+  <path d="M461 258h38M461 271h26" stroke="white" stroke-width="5" stroke-linecap="round"/>
+  <g transform="rotate(-7 178 240)">
+    <rect x="62" y="198" width="220" height="94" rx="18" fill="url(#glass)" stroke="#7FA9FF" stroke-opacity=".56"/>
+    <circle cx="92" cy="231" r="13" fill="#7A73FF"/>
+    <path d="M118 226h125M118 245h91" stroke="#D7E6FF" stroke-opacity=".8" stroke-width="7" stroke-linecap="round"/>
+    <path d="M84 270h152" stroke="#80E7FF" stroke-opacity=".7" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g transform="rotate(7 778 306)">
+    <rect x="681" y="257" width="222" height="102" rx="18" fill="url(#glass)" stroke="#73E8E1" stroke-opacity=".58"/>
+    <circle cx="715" cy="290" r="12" fill="#2DD4BF"/>
+    <path d="m710 290 4 4 7-9" stroke="#082A39" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M741 284h128M741 303h96" stroke="#D7F8F6" stroke-opacity=".85" stroke-width="7" stroke-linecap="round"/>
+    <rect x="707" y="327" width="165" height="13" rx="6.5" fill="#203C5A"/>
+    <rect x="707" y="327" width="117" height="13" rx="6.5" fill="#31D9C4"/>
+  </g>
+  <rect x="350" y="447" width="260" height="38" rx="19" fill="#152B50" stroke="#83CFFF" stroke-opacity=".55"/>
+  <circle cx="373" cy="466" r="5" fill="#66F0E0"/>
+  <text x="390" y="472" fill="#DBF7FF" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="2">SMARTASSIST AI</text>
 </svg>

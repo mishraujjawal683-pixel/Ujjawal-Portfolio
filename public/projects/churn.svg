@@ -1,16 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
-  <rect width="960" height="540" fill="#08111d"/>
-  <rect x="48" y="48" width="864" height="444" rx="24" fill="#101c2e" stroke="#263750"/>
-  <text x="82" y="98" fill="#f8fafc" font-family="Arial" font-size="26" font-weight="700">Customer Churn Analytics</text>
-  <rect x="82" y="126" width="250" height="120" rx="18" fill="#17243a"/>
-  <text x="108" y="166" fill="#94a3b8" font-family="Arial" font-size="18">Churn Risk</text>
-  <text x="108" y="214" fill="#60a5fa" font-family="Arial" font-size="44" font-weight="700">24.8%</text>
-  <rect x="352" y="126" width="526" height="250" rx="18" fill="#17243a"/>
-  <text x="380" y="166" fill="#94a3b8" font-family="Arial" font-size="18">Prediction Summary</text>
-  <polyline points="390,326 450,290 510,304 570,242 630,258 690,198 750,220 810,172" fill="none" stroke="#38bdf8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="82" y="270" width="250" height="106" rx="18" fill="#17243a"/>
-  <text x="108" y="306" fill="#94a3b8" font-family="Arial" font-size="18">Model Accuracy</text>
-  <text x="108" y="352" fill="#34d399" font-family="Arial" font-size="34" font-weight="700">Random Forest</text>
-  <rect x="82" y="398" width="796" height="58" rx="16" fill="#0d1727"/>
-  <text x="112" y="434" fill="#cbd5e1" font-family="Arial" font-size="18">Batch CSV predictions  •  Feature importance  •  Confusion matrix</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="48" y1="40" x2="930" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#062B38"/>
+      <stop offset=".56" stop-color="#0E3447"/>
+      <stop offset="1" stop-color="#111E3A"/>
+    </linearGradient>
+    <linearGradient id="line" x1="277" y1="352" x2="825" y2="145" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5BE6C1"/>
+      <stop offset="1" stop-color="#62B8FF"/>
+    </linearGradient>
+    <linearGradient id="gauge" x1="90" y1="384" x2="343" y2="386" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#32D6B1"/>
+      <stop offset=".7" stop-color="#F4C465"/>
+      <stop offset="1" stop-color="#FF6D82"/>
+    </linearGradient>
+    <radialGradient id="shine" cx="0" cy="0" r="1" gradientTransform="matrix(0 338 -401 0 475 206)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#27C9B0" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#27C9B0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <rect width="960" height="540" fill="url(#shine)"/>
+  <path d="M0 433c173-81 258 31 427-34 171-66 285-74 533-8v149H0V433Z" fill="#061824" fill-opacity=".62"/>
+  <g opacity=".15" stroke="#A5EDE2">
+    <path d="M65 136h830M65 206h830M65 276h830M65 346h830M65 416h830"/>
+    <path d="M150 90v350M300 90v350M450 90v350M600 90v350M750 90v350"/>
+  </g>
+  <g transform="rotate(-5 202 283)">
+    <rect x="69" y="153" width="270" height="254" rx="24" fill="#0D2638" stroke="#5EDFCB" stroke-opacity=".55" stroke-width="2"/>
+    <text x="96" y="193" fill="#9BBAC8" font-family="Arial,sans-serif" font-size="16" letter-spacing="2">CUSTOMER RISK</text>
+    <path d="M112 339a94 94 0 0 1 188 0" stroke="#284B5A" stroke-width="19" stroke-linecap="round"/>
+    <path d="M112 339a94 94 0 0 1 120-88" stroke="url(#gauge)" stroke-width="19" stroke-linecap="round"/>
+    <path d="m206 336 45-71" stroke="#FFE6A9" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="206" cy="336" r="11" fill="#F4C465"/>
+    <text x="206" y="389" fill="#F3FAFF" font-family="Arial,sans-serif" font-size="37" font-weight="700" text-anchor="middle">CHURN</text>
+  </g>
+  <g>
+    <rect x="391" y="101" width="492" height="294" rx="22" fill="#112B40" stroke="#3F657A" stroke-width="2"/>
+    <text x="426" y="143" fill="#D7EDF5" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="1.5">PREDICTION INSIGHTS</text>
+    <text x="426" y="176" fill="#81A9B9" font-family="Arial,sans-serif" font-size="14">Customer retention signals</text>
+    <path d="M429 328h416M429 278h416M429 228h416" stroke="#6F96A6" stroke-opacity=".2"/>
+    <path d="m438 312 62-42 57 13 61-75 60 34 58-53 58 18 52-63" stroke="url(#line)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="m726 198 68-45 52 18v73c-18 43-44 67-75 83-27-16-43-38-53-65" fill="#3ACBAF" fill-opacity=".12" stroke="#71E6D5" stroke-opacity=".75" stroke-width="2"/>
+    <path d="m753 233 15 15 31-38" stroke="#9DF7E7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(408 421)">
+    <rect width="129" height="54" rx="14" fill="#123B48" stroke="#2F8A87"/>
+    <circle cx="25" cy="27" r="8" fill="#5BE6C1"/>
+    <path d="M45 20h65M45 33h48" stroke="#CDE9EB" stroke-opacity=".78" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(555 421)">
+    <rect width="129" height="54" rx="14" fill="#123B48" stroke="#2F8A87"/>
+    <path d="M18 35V22m13 13V15m13 20V25" stroke="#68DDE2" stroke-width="8" stroke-linecap="round"/>
+    <path d="M62 20h48M62 33h37" stroke="#CDE9EB" stroke-opacity=".78" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(702 421)">
+    <rect width="158" height="54" rx="14" fill="#123B48" stroke="#2F8A87"/>
+    <path d="M18 28h11l8-10 10 19 9-13h11" stroke="#F5C66F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="81" y="33" fill="#DDF4F5" font-family="Arial,sans-serif" font-size="12" font-weight="700">MODEL SCORE</text>
+  </g>
 </svg>
