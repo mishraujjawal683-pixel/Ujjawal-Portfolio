@@ -53,13 +53,25 @@ export const stats = [
   { value: "3", label: "Live Apps" },
 ];
 
-export const coreTech = ["Python", "SQL", "Pandas", "NumPy", "Statsmodels", "FastAPI", "Scikit-learn", "Excel", "Power BI", "Tableau", "JavaScript", "Chart.js"];
+export const coreTech = ["Python", "Pandas", "Scikit-learn", "FastAPI", "Vercel", "Statsmodels", "Chart.js", "n8n", "Mistral AI", "SerpApi", "Webhooks"];
 
 export const skills = [
-  { group: "Programming", items: ["Python", "Pandas", "NumPy", "Scikit-learn", "Statsmodels", "SQL"] },
-  { group: "Analysis", items: ["Exploratory data analysis", "Data cleaning", "Data pipelines", "Time-series forecasting", "Predictive analytics"] },
-  { group: "Visualization", items: ["Microsoft Excel", "Power BI", "Tableau", "Streamlit", "Chart.js"] },
-  { group: "AI & Automation", items: ["Generative AI", "n8n workflows", "Mistral AI", "LLM integration", "SerpApi", "API integration"] },
+  {
+    group: "SmartAssist AI",
+    items: ["n8n", "Mistral AI", "SerpApi", "Webhooks", "AI Agents", "LLM Integration", "Live Web Search", "Conversation Memory", "Calculator Tools"],
+  },
+  {
+    group: "Customer Churn",
+    items: ["Python", "Pandas", "Scikit-learn", "Random Forest", "FastAPI", "Churn Classification", "CSV Batch Prediction", "Model Evaluation"],
+  },
+  {
+    group: "Student Marks",
+    items: ["Python", "Pandas", "Scikit-learn", "Linear Regression", "FastAPI", "Feature Engineering", "Model Metrics", "Marks Prediction"],
+  },
+  {
+    group: "Crop Price Forecasting",
+    items: ["Python", "Pandas", "Statsmodels", "Chart.js", "Time-Series Forecasting", "Seasonal Average", "Holt-Winters", "ARIMA", "Weekly Forecasts", "Market Analysis"],
+  },
 ];
 
 // category is used by the filter buttons. image: "/projects/name.png" (optional, put file in /public/projects)
