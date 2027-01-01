@@ -27,10 +27,10 @@ export default function ProjectsGrid({ projects }: { projects: Project[] }) {
         ))}
       </div>
 
-      <div className="mx-auto mt-10 grid max-w-xl gap-6">
+      <div className="mx-auto mt-8 grid w-full max-w-[353px] gap-5">
         {shown.map((p) => (
-          <article key={p.title} className="tab-in group flex flex-col overflow-hidden rounded-2xl border border-[#263750] bg-[#10243d] text-white shadow-xl shadow-slate-950/10 transition hover:-translate-y-1 hover:border-brand hover:shadow-2xl">
-            <div className="relative aspect-[16/9] overflow-hidden bg-[#09111f]">
+          <article key={p.title} className="tab-in group flex flex-col overflow-hidden rounded-2xl border border-[#263750] bg-[#10243d] text-white shadow-lg shadow-slate-950/10 transition hover:-translate-y-1 hover:border-brand">
+            <div className="relative aspect-[16/8.5] overflow-hidden bg-[#09111f]">
               {p.image ? (
                 // eslint-disable-next-line @next/next/no-img-element
                 <img src={p.image} alt={`${p.title} project preview`} className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
@@ -38,15 +38,15 @@ export default function ProjectsGrid({ projects }: { projects: Project[] }) {
                 <div className="grid h-full place-items-center px-4 text-center text-lg font-extrabold tracking-tight text-white/90">{p.title}</div>
               )}
             </div>
-            <div className="flex flex-1 flex-col p-6">
-              <h3 className="text-xl font-bold tracking-tight">{p.title}</h3>
-              <p className="mt-3 flex-1 text-sm leading-relaxed text-slate-300">{p.description}</p>
-              <ul className="mt-5 flex flex-wrap gap-2">
+            <div className="flex flex-1 flex-col p-5">
+              <h3 className="text-lg font-bold tracking-tight">{p.title}</h3>
+              <p className="mt-2 flex-1 text-sm leading-[1.55] text-slate-300">{p.description}</p>
+              <ul className="mt-4 flex flex-wrap gap-2">
                 {p.stack.map((t) => (
-                  <li key={t} className="rounded-md border border-[#2b4364] px-3 py-1.5 font-mono text-xs text-slate-200">{t}</li>
+                  <li key={t} className="rounded-md border border-[#2b4364] px-2.5 py-1 font-mono text-xs text-slate-200">{t}</li>
                 ))}
               </ul>
-              <div className="mt-5 flex flex-wrap gap-x-6 gap-y-3">
+              <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
                 {p.github && (
                   <a href={p.github} target="_blank" rel="noopener noreferrer" aria-label={`${p.title} on GitHub`} className="inline-flex items-center gap-2 text-sm font-semibold text-emerald-400 transition hover:text-emerald-300">
                     <GitHubIcon /> <span>GitHub</span>

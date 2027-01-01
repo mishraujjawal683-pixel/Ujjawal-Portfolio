@@ -69,7 +69,7 @@ export const projects = [
     category: "Automation",
     stack: ["n8n", "Mistral AI", "SerpApi", "Webhooks"],
     description:
-      "An AI agent with live web search, a calculator tool and memory for context-aware replies. I fixed SerpApi schema and rate-limit errors by moving the model from Groq to Mistral AI, and a SerpApi developer advocate featured it under #BuiltWithSerpApi.",
+      "An AI agent with live web search, calculator tools and memory for context-aware replies.",
     image: "/projects/smartassist.svg",
     github: "",
     live: "",
