@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#08111d"/>
+  <rect x="48" y="48" width="864" height="444" rx="24" fill="#101c2e" stroke="#263750"/>
+  <text x="82" y="98" fill="#f8fafc" font-family="Arial" font-size="26" font-weight="700">Crop Price Forecasting</text>
+  <rect x="82" y="126" width="796" height="54" rx="14" fill="#17243a"/>
+  <text x="112" y="160" fill="#94a3b8" font-family="Arial" font-size="17">District</text>
+  <text x="360" y="160" fill="#94a3b8" font-family="Arial" font-size="17">Crop</text>
+  <text x="608" y="160" fill="#94a3b8" font-family="Arial" font-size="17">Unit</text>
+  <rect x="82" y="202" width="796" height="246" rx="18" fill="#17243a"/>
+  <line x1="118" y1="388" x2="842" y2="388" stroke="#334155" stroke-width="2"/>
+  <polyline points="118,356 180,330 242,342 304,292 366,306 428,270 490,282 552,236 614,250 676,214 738,224 842,176" fill="none" stroke="#34d399" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="112" y="428" fill="#86efac" font-family="Arial" font-size="18">7-day mandi price trend  •  CSV export</text>
+</svg>

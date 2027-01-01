@@ -70,7 +70,7 @@ export const projects = [
     stack: ["n8n", "Mistral AI", "SerpApi", "Webhooks"],
     description:
       "An AI agent with live web search, a calculator tool and memory for context-aware replies. I fixed SerpApi schema and rate-limit errors by moving the model from Groq to Mistral AI, and a SerpApi developer advocate featured it under #BuiltWithSerpApi.",
-    image: "",
+    image: "/projects/smartassist.svg",
     github: "",
     live: "",
   },
@@ -80,7 +80,7 @@ export const projects = [
     stack: ["Python", "FastAPI", "Pandas", "Scikit-learn"],
     description:
       "A Random Forest app that estimates churn probability from customer tenure, monthly charges, and contract type, with batch CSV predictions and downloadable results. It also includes evaluation metrics, a confusion matrix, feature importance, and sample data. The training dataset is synthetic and for demonstration only.",
-    image: "",
+    image: "/projects/churn.svg",
     github: "https://github.com/mishraujjawal683-pixel/Customer-churn-prediction-",
     live: "https://customer-churn-prediction-nu-steel.vercel.app/",
   },
@@ -90,7 +90,7 @@ export const projects = [
     stack: ["Python", "Scikit-learn", "Pandas", "Streamlit"],
     description:
       "A Linear Regression app that estimates student marks from study hours, attendance and previous exam results. The model is evaluated with MAE and R2 score, and users get a prediction as soon as they enter their inputs.",
-    image: "",
+    image: "/projects/student-marks.svg",
     github: "https://github.com/mishraujjawal683-pixel/Student-Marks-Prediction",
     live: "https://student-marks-prediction.vercel.app/predict",
   },
@@ -100,7 +100,7 @@ export const projects = [
     stack: ["JavaScript", "HTML/CSS", "Vercel", "data.gov.in API"],
     description:
       "A farmer-focused mandi dashboard for checking crop prices by district and unit, viewing a seven-day price trend estimate, and downloading mandi records as CSV. Live government data is used when the API key is configured; sample data is available otherwise.",
-    image: "",
+    image: "/projects/crop-price.svg",
     github: "https://github.com/mishraujjawal683-pixel/Crop-Price-Forcasting",
     live: "https://crop-price-forcasting-ut5w.vercel.app/",
   },

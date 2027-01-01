@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#09111f"/>
+  <rect x="48" y="48" width="864" height="444" rx="24" fill="#101c2e" stroke="#263750"/>
+  <rect x="48" y="48" width="864" height="64" rx="24" fill="#15243a"/>
+  <circle cx="82" cy="80" r="10" fill="#34d399"/>
+  <text x="106" y="88" fill="#dbeafe" font-family="Arial" font-size="24" font-weight="700">SmartAssist AI</text>
+  <rect x="84" y="148" width="520" height="86" rx="18" fill="#1b2c46"/>
+  <circle cx="126" cy="191" r="24" fill="#2563eb"/>
+  <text x="168" y="184" fill="#bfdbfe" font-family="Arial" font-size="20">How can I help you today?</text>
+  <text x="168" y="218" fill="#94a3b8" font-family="Arial" font-size="16">Web search, calculations and context memory</text>
+  <rect x="356" y="258" width="520" height="86" rx="18" fill="#12372f"/>
+  <text x="388" y="292" fill="#d1fae5" font-family="Arial" font-size="20">Live web search connected</text>
+  <text x="388" y="326" fill="#86efac" font-family="Arial" font-size="16">n8n workflow + Mistral AI</text>
+  <rect x="84" y="382" width="792" height="70" rx="18" fill="#0b1626" stroke="#2d4162"/>
+  <text x="112" y="424" fill="#64748b" font-family="Arial" font-size="18">Ask SmartAssist...</text>
+  <rect x="806" y="398" width="48" height="38" rx="10" fill="#2563eb"/>
+</svg>

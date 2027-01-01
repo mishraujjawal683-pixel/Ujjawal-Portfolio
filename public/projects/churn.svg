@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#08111d"/>
+  <rect x="48" y="48" width="864" height="444" rx="24" fill="#101c2e" stroke="#263750"/>
+  <text x="82" y="98" fill="#f8fafc" font-family="Arial" font-size="26" font-weight="700">Customer Churn Analytics</text>
+  <rect x="82" y="126" width="250" height="120" rx="18" fill="#17243a"/>
+  <text x="108" y="166" fill="#94a3b8" font-family="Arial" font-size="18">Churn Risk</text>
+  <text x="108" y="214" fill="#60a5fa" font-family="Arial" font-size="44" font-weight="700">24.8%</text>
+  <rect x="352" y="126" width="526" height="250" rx="18" fill="#17243a"/>
+  <text x="380" y="166" fill="#94a3b8" font-family="Arial" font-size="18">Prediction Summary</text>
+  <polyline points="390,326 450,290 510,304 570,242 630,258 690,198 750,220 810,172" fill="none" stroke="#38bdf8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="82" y="270" width="250" height="106" rx="18" fill="#17243a"/>
+  <text x="108" y="306" fill="#94a3b8" font-family="Arial" font-size="18">Model Accuracy</text>
+  <text x="108" y="352" fill="#34d399" font-family="Arial" font-size="34" font-weight="700">Random Forest</text>
+  <rect x="82" y="398" width="796" height="58" rx="16" fill="#0d1727"/>
+  <text x="112" y="434" fill="#cbd5e1" font-family="Arial" font-size="18">Batch CSV predictions  •  Feature importance  •  Confusion matrix</text>
+</svg>

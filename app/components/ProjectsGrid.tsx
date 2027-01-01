@@ -29,36 +29,31 @@ export default function ProjectsGrid({ projects }: { projects: Project[] }) {
 
       <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         {shown.map((p) => (
-          <article key={p.title} className="tab-in group flex flex-col overflow-hidden rounded-2xl border border-line transition hover:-translate-y-1 hover:border-brand hover:shadow-lg">
-            <div className="relative aspect-[16/9] overflow-hidden bg-gradient-to-br from-brand to-ink">
+          <article key={p.title} className="tab-in group flex flex-col overflow-hidden rounded-2xl border border-[#263750] bg-[#101c2e] text-white shadow-xl shadow-slate-950/10 transition hover:-translate-y-1 hover:border-brand hover:shadow-2xl">
+            <div className="relative aspect-[16/9] overflow-hidden bg-[#09111f]">
               {p.image ? (
                 // eslint-disable-next-line @next/next/no-img-element
                 <img src={p.image} alt={`${p.title} screenshot`} className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
               ) : (
                 <div className="grid h-full place-items-center px-4 text-center text-lg font-extrabold tracking-tight text-white/90">{p.title}</div>
               )}
-              <span className="absolute left-3 top-3 rounded-full bg-surface/90 px-3 py-1 text-xs font-semibold text-brand">{p.category}</span>
             </div>
             <div className="flex flex-1 flex-col p-6">
               <h3 className="text-xl font-bold">{p.title}</h3>
-              <p className="mt-3 flex-1 text-sm leading-relaxed text-muted">{p.description}</p>
+              <p className="mt-3 flex-1 text-sm leading-relaxed text-slate-300">{p.description}</p>
               <ul className="mt-5 flex flex-wrap gap-2">
                 {p.stack.map((t) => (
-                  <li key={t} className="rounded-md bg-brand-tint px-2 py-1 font-mono text-xs text-brand">{t}</li>
+                  <li key={t} className="rounded-md bg-slate-700/80 px-2.5 py-1.5 font-mono text-xs text-sky-200">{t}</li>
                 ))}
               </ul>
-              <p className="mt-4 flex items-center gap-2 text-xs font-semibold text-muted">
-                <span className={`h-2 w-2 rounded-full ${p.live ? "bg-green-500" : "bg-line"}`} />
-                {p.live ? "Live" : "Built"}
-              </p>
-              <div className="mt-5 flex flex-wrap gap-3">
+              <div className="mt-5 flex flex-wrap gap-5">
                 {p.github && (
-                  <a href={p.github} target="_blank" rel="noopener noreferrer" aria-label={`${p.title} on GitHub`} className="inline-flex items-center gap-2 rounded-lg border border-line px-4 py-2 text-sm font-semibold text-ink transition hover:border-brand hover:text-brand">
+                  <a href={p.github} target="_blank" rel="noopener noreferrer" aria-label={`${p.title} on GitHub`} className="inline-flex items-center gap-2 text-sm font-semibold text-sky-300 transition hover:text-sky-200">
                     <GitHubIcon /> GitHub
                   </a>
                 )}
                 {p.live && (
-                  <a href={p.live} target="_blank" rel="noopener noreferrer" aria-label={`${p.title} live demo`} className="inline-flex items-center gap-2 rounded-lg bg-brand px-4 py-2 text-sm font-semibold text-white transition hover:bg-brand-dark">
+                  <a href={p.live} target="_blank" rel="noopener noreferrer" aria-label={`${p.title} live demo`} className="inline-flex items-center gap-2 text-sm font-semibold text-emerald-400 transition hover:text-emerald-300">
                     <ExternalIcon /> Live Demo
                   </a>
                 )}
